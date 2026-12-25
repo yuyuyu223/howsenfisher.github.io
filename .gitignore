@@ -8,3 +8,5 @@ push.sh
 .jekyll-metadata
 run_server_local.sh
 .vscode/
+
+.sass-cache

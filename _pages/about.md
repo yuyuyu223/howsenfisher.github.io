@@ -69,6 +69,19 @@ I completed a research internship at <a href="https://www.lixiang.com/" target="
 </div>
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/lumen-gs.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[LUMEN-GS: Towards Light-Disentangled and Intrinsic-Aware Gaussian Splatting for Feed-Forward Sparse-View Street Reconstruction](https://openreview.net/forum?id=xanjAjimtr)
+
+**Haochen Yu**, Qiankun Liu, Qi Mei, Hongyuan Liu, Jianfei Jiang, Xianglong Meng, Yida Wang, Kun Zhan, Jiansheng Chen, Huimin Ma
+
+<img src=""> 
+[**Project**](javascript:void(0))    [**Code**](javascript:void(0))    [**Paper**](https://openreview.net/forum?id=xanjAjimtr)
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/BridgeMVS.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -80,19 +93,6 @@ Jianfei Jiang†, **Haochen Yu**†, Qiankun Liu, Rui Yang, Hongyuan Liu, Xiangl
 
 <img src=""> 
 [**Project**](javascript:void(0))    [**Code**](https://github.com/JianfeiJ/BridgeMVS)    [**Paper**](https://openreview.net/forum?id=Z1iGG61Tr4)
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/lumen-gs.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[LUMEN-GS: Towards Light-Disentangled and Intrinsic-Aware Gaussian Splatting for Feed-Forward Sparse-View Street Reconstruction](https://openreview.net/forum?id=xanjAjimtr)
-
-**Haochen Yu** et al.
-
-<img src=""> 
-[**Project**](javascript:void(0))    [**Code**](javascript:void(0))    [**Paper**](https://openreview.net/forum?id=xanjAjimtr)
 </div>
 </div>
 
