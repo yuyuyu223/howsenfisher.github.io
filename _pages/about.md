@@ -27,7 +27,7 @@ I received the B.E. degree from the Department of Computer Science and Technolog
   <span class="tag">Autonomous Driving Simulation</span>
 </div>
 
-My work has led to <a href="#-papers">10 papers</a> at conferences and journals including **CVPR, NeurIPS, ICCV, AAAI, ICASSP, IEEE TIP and IEEE TCSVT** — five of them as first or co-first author — together with two competition papers, and <a href="#-honors-and-awards">national-level awards</a> including the first prize in the National College Student Mathematics Competition and a Finalist award in the ICM.
+My work has led to <a href="#-papers">12 papers</a> at conferences and journals including **CVPR, NeurIPS, ICCV, AAAI, ICASSP, IEEE TIP and IEEE TCSVT** — seven of them as first or co-first author — together with two competition papers, and <a href="#-honors-and-awards">national-level awards</a> including the first prize in the National College Student Mathematics Competition and a Finalist award in the ICM.
 
 I completed a research internship at <a href="https://www.lixiang.com/" target="_blank" rel="noopener">Li Auto</a> and am currently working as a Physical AI Talent Program intern at <a href="https://www.xiaopeng.com/" target="_blank" rel="noopener">Xpeng Motors</a>. I lead the <a href="#-research-projects">GSim</a> generative autonomous-driving simulator and take part in three national-level research projects, one of them as student lead.
 
@@ -36,6 +36,9 @@ I completed a research internship at <a href="https://www.lixiang.com/" target="
 </div>
 
 # 🔥 News
+- *2026.12*: &nbsp;📄 GauCy received a minor revision at <font color="red">IEEE TPAMI 2027</font>.
+- *2026.12*: &nbsp;🎉🎉 LUMEN-GS, our light-disentangled and intrinsic-aware Gaussian Splatting model for sparse-view street reconstruction, is accepted by <font color="red">ICLR 2027</font>.
+- *2026.09*: &nbsp;🎉🎉 BridgeMVS accepted by <font color="red">NeurIPS 2026</font>.
 - *2026.09*: &nbsp;💻 GSim, our generative autonomous-driving world simulator built on a pure 3DGS representation, will be open-sourced soon.
 - *2026.06*: &nbsp;🚀 Joined Xpeng Motors as a Physical AI Talent Program Intern, working on feed-forward 3DGS reconstruction for the world simulator.
 - *2026.02*: &nbsp;🎉🎉 Unposed-to-3D accepted by <font color="red">CVPR 2026</font>.
@@ -51,6 +54,47 @@ I completed a research internship at <a href="https://www.lixiang.com/" target="
 
 
 # 📝 Papers 
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2027 (Minor Revision)</div><img src='images/gaucy.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[GauCy: Hybrid Cylinder-Emissive Gaussian Splatting for 3D Sparse-View Driving Scenes Reconstruction](https://arxiv.org/pdf/2510.07856)
+
+**Haochen Yu**, Qiankun Liu , Hongyuan Liu, Jianfei Jiang, Juntao Lyu, Jiansheng Chen, Huimin Ma
+
+<img src=""> [**Project**](https://xyzc-ylinder-projectpage.vercel.app/)   [**Code**](https://github.com/yuyuyu223/XYZCylinder)    [**Paper**](https://arxiv.org/pdf/2510.07856)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/BridgeMVS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion](https://openreview.net/forum?id=Z1iGG61Tr4)
+
+Jianfei Jiang†, **Haochen Yu**†, Qiankun Liu, Rui Yang, Hongyuan Liu, Xianglong Meng, Jiansheng Chen, Huimin Ma
+
+† *Co-first authors.*
+
+<img src=""> 
+[**Project**](javascript:void(0))    [**Code**](https://github.com/JianfeiJ/BridgeMVS)    [**Paper**](https://openreview.net/forum?id=Z1iGG61Tr4)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/lumen-gs.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[LUMEN-GS: Towards Light-Disentangled and Intrinsic-Aware Gaussian Splatting for Feed-Forward Sparse-View Street Reconstruction](https://openreview.net/forum?id=xanjAjimtr)
+
+**Haochen Yu** et al.
+
+<img src=""> 
+[**Project**](javascript:void(0))    [**Code**](javascript:void(0))    [**Paper**](https://openreview.net/forum?id=xanjAjimtr)
+</div>
+</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/CVPR2026.png' alt="sym" width="100%"></div></div>
@@ -84,11 +128,11 @@ Juntao Lyu†, **Haochen Yu**†, Hongyuan Liu, Qi Mei, Huimin Ma, Tianyu Hu
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2025.10</div><img src='images/gaucy.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[GauCy: Hybrid Cylinder-Emissive Gaussian Splatting for 3D Sparse-View Driving Scenes Reconstruction](https://arxiv.org/pdf/2510.07856)
+[XYZCylinder: Towards Compatible Feed-Forward 3D Gaussian Splatting for Driving Scenes via Unified Cylinder Lifting Method](../assets/file/XYZCylinder.pdf)
 
 **Haochen Yu**, Qiankun Liu , Hongyuan Liu, Jianfei Jiang, Juntao Lyu, Jiansheng Chen, Huimin Ma
 
-<img src=""> [**Project**](https://xyzc-ylinder-projectpage.vercel.app/)   [**Code**](https://github.com/yuyuyu223/XYZCylinder)    [**Paper**]()
+<img src=""> [**Project**](https://xyzc-ylinder-projectpage.vercel.app/)   [**Code**](https://github.com/yuyuyu223/XYZCylinder)    [**Paper**](../assets/file/XYZCylinder.pdf)
 
 </div>
 </div>
@@ -463,7 +507,7 @@ Haochen Yu, Xueyuan Yang (*equal contribution*)
   <div class="card-body">
     <div class="card-title">Li Auto Inc.<span class="card-role">Research Intern (Foundation Model)</span></div>
     <div class="card-sub">Space Reconstruction Team, Action Intelligence, Foundation Model Department · Beijing, China</div>
-    <div class="card-note">3D asset adaptation for the autonomous-driving simulator; produced LUMEN-GS, a light-disentangled feed-forward 3D Gaussian Splatting model, submitted to NeurIPS 2026.</div>
+    <div class="card-note">3D asset adaptation for the autonomous-driving simulator; produced LUMEN-GS, a light-disentangled feed-forward 3D Gaussian Splatting model, accepted by ICLR 2027.</div>
   </div>
   <div class="card-date">2025.12 – 2026.06</div>
   <div class="icon-chip ended" title="Completed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
